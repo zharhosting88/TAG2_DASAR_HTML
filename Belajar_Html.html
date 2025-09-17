@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belajar HTML - Bareng zhapCode</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #000, #071833 0%, #071022 100%);
+      color: white;
+      line-height: 1.6;
+    }
+    header {
+      background: rgba(255,255,255, 0.0);
+      color: #fff;
+      text-align: center;
+      padding: 20px 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+      border-radius: 0 0 25px 25px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 25px;
+      font-family: serif;
+    }
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+    .card {
+      background: rgba(255,255,255,0.0);
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+      margin-bottom: 20px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin-top: 0;
+      color: white;
+      font-size: 22px;
+    }
+    pre {
+      background: #2d2d2d;
+      color: #eee;
+      padding: 12px;
+      border-radius: 6px;
+      overflow-x: auto;
+      font-size: 14px;
+    }
+    iframe {
+      width: 100%;
+      min-height: 120px;
+      border: 1px solid #333;
+      border-radius: 6px;
+      margin-top: 10px;
+      color: #fff;
+    }
+    textarea {
+      width: 95%;
+      min-height: 120px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      padding: 10px;
+      font-family: monospace;
+      font-size: 14px;
+      margin-top: 10px;
+      resize: vertical;
+    }
+    button {
+      background: rgba(255,255,255,0.0);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+      color: #fff;
+      border: 1px solid #fff;
+      border-radius: 10px;
+      padding: 10px 16px;
+      margin-top: 10px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    button:hover {
+      background: #2980b9;
+    }
+    footer {
+      background: rgba(25,255,255, 0.0);
+      color: #fff;
+      text-align: center;
+      padding: 15px 10px;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+  
+  .judul {
+    font-size: 20px;
+  }
+  
+  a {
+  font-family: Segoe UI;
+  color: #ff5722;     
+  text-decoration: none;
+}
+
+a:hover {
+  color: #00e5ff;     
+  text-decoration: underline;  
+}
+  
+a img {
+  width: 80px;      
+  height: auto;     
+  display: block;     
+  margin: 20px auto;  
+  border-radius: 15px;
+  transition: transform 0.3s ease; 
+}
+
+a img:hover {
+  transform: scale(1.1); 
+}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1><strong>Belajar Tag<sup>2</sup> Dasar HTML</strong></h1>
+  <p>Dasar-dasar Tag HTML & Cara Menggunakannya</p>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h2 id="awal">pengertian & sejarah singkat</h2>
+    <p align="justify">apa itu html? HTML (HyperText Markup Language) adalah bahasa standar untuk membuat struktur halaman web. HTML menggunakan tag untuk menandai elemen seperti teks, gambar, link, tabel, dan lainnya, HTML di ciptakan oleh tim berners lee pada tahun 1991,
+      berikut struktur<sup>2</sup> html:
+      <ol>
+        <li><code>&lt;html&gt; &lt;/html&gt;</code></li>
+        <li><code>&lt;head&gt; &lt;/head&gt;</code></li>
+         <li><code>&lt;title&gt; &lt;/title&gt;</code></li>
+        <li><code>&lt;body&gt; &lt;/body&gt;</code></li>
+      </ol>
+      tata letak nya sebagai berikut:<br>
+      <code>
+        &lt;!DOCTYPE html&gt;<br>
+      &lt;html&gt;<br>
+        &lt;head&gt;<br>
+          &lt;title&gt;contoh&lt;/title&gt;<br>
+       &lt;/head&gt;<br>
+        &lt;body&gt;<br>
+         isi halaman web<br>
+       &lt;/body&gt;<br>
+      &lt;/html&gt;
+      </code><br>
+      🗣️ : kok itu ada doctype nya emng termasuk struktur html
+      <br>👤 : ouh engga, itu gk termasuk struktur/tag html, doctype itu hanya sebuah deklarasi dan untuk memberitahu ke browser
+      tentang versi html yang di gunakan dalam dokumen tersebut, di html5, deklarasi yang di gunakan
+      adalah &lt;!DOCTYPE html&gt;, perlu di ketahui deklarasi &lt;!DOCTYPE&gt; gak bersifat <i>case-sensitive</i> jadi bisa ditulis 
+      pake huruf besar maupun kecil.<br>
+    </p>
+      <h3><b>tanpa perlu lama lama mari kita langsung ke... materi nya</b></h3>
+  </div>
+
+  <div class="card">
+    <h2>Contoh Tag Dasar</h2>
+    <p class="judul" id="tag h1-h6"><b>1. Tag Heading:</b> digunakan untuk judul.</p>
+    <p align="justify">tag heading/judul, menyediakan 6 buah tag yaitu h1-h6, <b>h1</b> merupakan ukuran text yang paling besar
+      dan <b>h6</b> adalah ukuran text yang paling kecil
+    </p>
+    <pre>
+      &lt;h1&gt;Ini h1&lt;/h1&gt;
+      &lt;h2&gt;Ini h2&lt;/h2&gt;
+      &lt;h3&gt;Ini h3&lt;/h3&gt;
+      &lt;h4&gt;Ini h4&lt;/h4&gt;
+      &lt;h5&gt;Ini h5&lt;/h5&gt;
+      &lt;h6&gt;Ini h6&lt;/h6&gt;
+    </pre>
+    <iframe srcdoc="<style>
+    body { background:#1e1e1e; color:white; font-family: Arial, sans-serif; }
+  </style>
+      <h1>ini h1</h1> <h2>ini h2</h2> <h3>ini h3</h3> <h4>ini h4</h4> <h5>ini h5</h5> <h6>Ini h6</h6>"></iframe>
+
+    <p class="judul" id="tag p"><b>2. Tag Paragraf:</b> untuk teks biasa.</p>
+    <pre>&lt;p&gt;Ini adalah paragraf HTML.&lt;/p&gt;
+      &lt;p align="center"&gt;ini adalah paragraf yang menggunakan nilai center&lt;/p&gt;
+    </pre>
+    <iframe srcdoc="<style>
+    body { background:#1e1e1e; color:white; font-family: Arial, sans-serif; }
+  </style>
+      <p>Ini adalah paragraf HTML.</p><p align='center'>ini adalah paragraf yang menggunakan nilai center</p>"></iframe>
+    <p align="justify">tag &lt;p&gt; bisa di kolaburasikan dengan nilai berikut:<br>
+      <ul>
+        <li>center, rata tengah</li>
+        <li>justify, rata kanan kiri</li>
+        <li>right, rata kanan</li>
+        <li>left, rata kiri</li>
+      </ul>
+      jenis-jenis nilai berikut di taro pada atribut <code>align</code>, contoh<br>
+      &lt;p align="justify"&gt;muhammad idzhar al-asy'ari&lt;/p&gt;
+    </p>
+
+    <p class="judul" id="tag link"><b>3. Tag Link:</b> untuk membuat tautan.</p>
+    <p align="justify">tag a href/link bisa di kolaburasika dengan tag gambar, cara menkolaburasikan nya sebagai berikut: <br>
+      <code>
+        &lt;a href='https://wa.me/62858**57**14'&gt;<br>
+        &lt;img src="whatsapp.jpg" alt="kontak saya"&gt;<br>
+        &lt;/a&gt;</code>
+    </p>
+    <pre>&lt;a href='https://wa.me/62858**57**14'&gt;Kunjungi Situs&lt;/a&gt;</pre>
+    <iframe srcdoc="<style>
+    body { background:#1e1e1e; color:white; font-family: Arial, sans-serif; }
+  </style>
+      <a href='https://Wa.me/6285811570814'>contact me</a>"></iframe>
+    
+    <p class="judul" id="tag gambar"><b>4. Tag Gambar:</b> untuk membuat gambar.</p>
+    <pre>&lt;img src="botak.jpg" alt="eror"&gt;</pre>
+    <iframe srcdoc="<img src='https://i.imgur.com/0z9BiEB.jpeg' alt='eror' width='100px' height='100px'> "> </iframe>
+    <p align="justify">perlu di ketahui jika ingin menaro gambar pada website, gambar yang ingin di masukan harus satu folder klo males atau gk tau cara nya, panggil nama folder yang ada gambar tersebut, contoh: <br> &lt;img src="download/botak.jpg"&gt;
+      <br> <b>download = nama folder</b> <br> <b>botak.jpg = nama gambar</b> <br> klo gambar nya ingin bisa di lihat publik harus di hosting (gambar ke url) dulu, cara nya bisa pake situs hosting gratis salah satu nya imgur, tinggal upload gambar yang 
+      pengen di jadiin link setelah itu tunggu beberapa detik nanti bakal di kasih link gambar nya
+      contoh :<br>https://imgur.com/56789xyz.jpg <br> nanti tinggal salin link nya tempel di kode <code>&lt;img src="tempel link nya di sini"&gt;</code>
+    </p>
+    
+    <p class="judul" id="tag text tebal"><b>5. Tag text tebal(bold):</b> untuk membuat text menjadi tebal.</p>
+    <p align="justify">teks akan di tampilkan dalam ke adaan tebal (bold)</p>
+    <pre>&lt;b&gt;bullshit&lt;/b&gt;</pre>
+    <iframe srcdoc="
+      <style>
+    body { background:#1e1e1e; color:white; font-family: Arial, sans-serif; }
+  </style>
+      <b>bullshit</b> "> </iframe>
+    
+    <p class="judul" id="tag table"><b>6. Tag table:</b> untuk membuat tabel.</p>
+    <p align="justify">Elemen tabel berisi property &lt;tr&gt; untuk menentukan baris (table row) yang di dalam nya
+      terdapat property &lt;td&gt; untuk menampilkan data pada setiap cell tabel. untuk mendefinisikan table heading 
+      atau yang biasa di sebut judul tiap kolom menggunakan tag &lt;th&gt;...&lt;/th&gt;.
+    </p>
+    <pre>
+      &lt;table border="1"&gt;<br>
+      &lt;tr&gt;<br>
+      &lt;th&gt;nama&lt;/th&gt;<br>
+      &lt;th&gt;kelas&lt;/th&gt;<br>
+      &lt;th&gt;usia&lt;/th&gt;<br>
+      &lt;/tr&gt;<br>
+      &lt;tr&gt;<br>
+      &lt;td&gt;zhar&lt;/td&gt;<br>
+      &lt;td&gt;12&lt;/td&gt;<br>
+      &lt;td&gt;17&lt;/td&gt;<br>
+      &lt;/tr&gt;<br>
+      &lt;/table&gt;<br><br>
+      &lt;table border="1"&gt;<br>
+      &lt;tr&gt;<br>
+      &lt;td&gt;nama&lt;/td&gt;<br>
+      &lt;td&gt;kelas&lt;/td&gt;<br>
+      &lt;td&gt;usia&lt;/td&gt;<br>
+      &lt;/tr&gt;<br>
+      &lt;tr&gt;<br>
+      &lt;td&gt;zhar&lt;/td&gt;<br>
+      &lt;td&gt;12&lt;/td&gt;<br>
+      &lt;td&gt;17&lt;/td&gt;<br>
+      &lt;/tr&gt;<br>
+      &lt;/table&gt;
+    </pre>
+    <iframe srcdoc="
+      <style>
+    body { background:#1e1e1e; color:white; font-family: Arial, sans-serif; }
+  </style>
+      <table border='1'>
+      <tr>
+      <th>nama</th>
+      <th>kelas</th>
+      <th>usia</th>
+      </tr>
+      <tr>
+      <td>zhar</td>
+      <td>12</td>
+      <td>17</td>
+      </tr>
+      </table><br><br>
+      <table border='1'>
+      <tr>
+      <td>nama</td>
+      <td>kelas</td>
+      <td>usia</td>
+      </tr>
+      <tr>
+      <td>zhar</td>
+      <td>12</td>
+      <td>17</td>
+      </tr>
+      </table>
+       "> </iframe>
+    
+    <p class="judul" id="tag list"><b>7. Tag ol li dan ul li:</b> untuk membuat list.</p>
+    <p align="justify">tag <code>&lt;ol&gt;</code> <i>(ordered list)</i> adalah tag untuk membuat list berurutan, Di dalam tag <code>&lt;ol&gt;</code> harus ada item daftar yang ditulis dengan tag <code>&lt;li&gt;</code>, contoh:</p>
+    <pre>
+      &lt;ol&gt;
+      &lt;li&gt;pizza&lt;/li&gt;
+      &lt;li&gt;burger&lt;/li&gt;
+      &lt;li&gt;seblak&lt;/li&gt;
+      &lt;/ol&gt;
+    </pre>
+    <iframe srcdoc="
+      <style>
+    body { background:#1e1e1e; color:white; font-family: Arial, sans-serif; }
+  </style>
+      <ol>
+      <li>pizza</li>
+      <li>burger</li>
+      <li>seblak</li>
+      </ol>
+      "> </iframe>
+    
+    <p align="justify">tag <code>&lt;ul&gt;</code> <i>(under list)</i> adalah tag untuk membuat list tidak berurutan, di dalam tag <code>&lt;ul&gt;</code> juga harus ada item daftar yang di tulis dengan tag <code>&lt;li&gt;</code>, contoh:</p>
+    <pre>
+      &lt;ul&gt;
+      &lt;li&gt;burger&lt;/li&gt;
+      &lt;li&gt;hotdog&lt;/li&gt;
+      &lt;li&gt;pizza&lt;/li&gt;
+      &lt;/ul&gt;
+    </pre>
+    <iframe srcdoc="
+      <style>
+    body { background:#1e1e1e; color:white; font-family: Arial, sans-serif; }
+  </style>
+      <ul>
+      <li>burger</li>
+      <li>hotdog</li>
+      <li>pizza</li>
+      </ul>
+      "> </iframe>
+    
+    <p class="judul" id="tag input"><b>8. Tag input:</b> untuk membuat username, password, dll.</p>
+    <p align="left"><b><strong>- input tipe text <code>&lt;input type="text" name="nama"&gt;</code></strong></b></p>
+    <p align="justify">tipe masukan text adalah jenis input yang digunakan untuk menerima input dalam bentuk text atau karakter, contoh penggunaan nya adalah untuk mengumpulkan informasi seperti nama, username, atau input berupa text lain nya, contoh :</p>
+    <pre>
+      nama lengkap : &lt;br&gt;
+      &lt;input type="text" name="nama" placeholder="masukan username..."&gt;</pre>
+    <iframe srcdoc="
+      <style>
+    body { background:#1e1e1e; color:white; font-family: Arial, sans-serif; }
+  </style>
+      nama lengkap : <br>
+      <input type='text' name='nama' placeholder='masukan username...'> "> 
+    </iframe>
+    
+    <p align="left"><b><strong>- input tipe password <code>&lt;input type="password" name="pass"&gt;</code></strong></b></p>
+    <p align="justify">tipe masukan password adalah jenis input yang digunakan untuk menerima input dalam bentuk text atau karakter dan akan tersensor secara otomatis, contoh :</p>
+    <pre>
+      password : &lt;br&gt;
+      &lt;input type="password" name="pass" placeholder="masukan password..."&gt;</pre>
+    <iframe srcdoc="
+      <style>
+    body { background:#1e1e1e; color:white; font-family: Arial, sans-serif; }
+  </style>
+      password : <br>
+      <input type='password' name='pass' placeholder='masukan password...'> "> 
+    </iframe>
+    
+    <p align="left"><b><strong>- input tipe checkbox <code>&lt;input type="checkbox" name="kegiatan1"&gt;</code></strong></b></p>
+    <p align="justify">tipe checkbox adalah jenis input yang dapat di centang oleh user, user dapat memilih atau tidak memilih checkbox ini, tipe checkbox memiliki atribut checked yang jika di isi nilai nya akan membuat checkbox langsung terpilih, contoh :</p>
+    <pre>
+      &lt;h2&gt; pilih olahraga &lt;/h2&gt;
+      &lt;input type="checkbox" checked name="olahraga 1"&gt; sepak bola &lt;br&gt;
+      &lt;input type="checkbox" name="olahraga 2"&gt; voli &lt;br&gt;
+      &lt;input type="checkbox" name="olahraga 3"&gt; badminton &lt;br&gt;
+    </pre>
+    <iframe srcdoc="
+      <style>
+    body { background:#1e1e1e; color:white; font-family: Arial, sans-serif; }
+  </style>
+      <h2>pilih olahraga</h2>
+      <input type='checkbox' checked name='olahraga 1'>sepak bola<br>
+      <input type='checkbox' name='olahraga 2'>voli<br>
+      <input type='checkbox' name='olahraga 3'>badminton<br>
+      "> </iframe>
+    
+    <p align="left"><b><strong>- input tipe radio <code>&lt;input type="radio" name="gender" value="cowo"&gt;</code></strong></b></p>
+    <p align="justify">tipe radio, adalah jenis masukan yang mirip dengan checkbox, namun penggunaan nya hanya dapat memilih satu pilihan, seperti agama, usia, jenis kelamin, contoh :</p>
+    <pre>
+      &lt;h4&gt; pilih agama &lt;/h4&gt;
+      &lt;input type="radio" name="agama 1" value="islam"&gt; islam &lt;br&gt;
+      &lt;input type="radio" name="agama 2" value="kristen"&gt; kristen &lt;br&gt;
+      &lt;input type="radio" name="agama 3" value="budha"&gt; budha &lt;br&gt;
+    </pre>
+    <iframe srcdoc="
+      <style>
+    body { background:#1e1e1e; color:white; font-family: Arial, sans-serif; }
+  </style>
+      <h4>pilih agama</h4>
+      <input type='radio' name='agama' value='islam'>islam<br>
+      <input type='radio' name='agama' value='kristen'>kristen<br>
+      <input type='radio' name='agama' value='budha'>budha<br>
+      "> </iframe>
+    
+    <p align="left"><b><strong>- input tipe button <code>&lt;input type="button" value="login"&gt;</code></strong></b></p>
+    <p align="justify">button, merupakan objek tombol yang dapat di klik dan dapat di aktifkan ketika di klik, untuk membuat tombol bisa memakai 
+      dua metode yaitu memakai input type atau langsung pke tag button, contoh :</p>
+    <pre>
+      &lt;input type="button" value="login"&gt; &lt;br&gt;
+      &lt;h2&gt;atau&lt;/h2&gt;
+      &lt;button&gt;login&lt;/button&gt;
+    </pre>
+    <iframe srcdoc="
+      <style>
+    body { background:#1e1e1e; color:white; font-family: Arial, sans-serif; }
+  </style>
+      <input type='button' value='login'> <br>
+      <h2>atau</h2>
+      <button>login</button>
+      "></iframe>
+    
+    <p class="judul" id="tag select"><b>9. Tag select:</b> untuk memberikan masukan.</p>
+    <p>contoh :</p>
+    <pre>
+      &lt;select&gt; 
+      &lt;option value="1"&gt;kayang&lt;/option&gt;
+      &lt;option value="1"&gt;maen&lt;/option&gt;
+      &lt;option value="1"&gt;tidur&lt;/option&gt;
+      &lt;/select&gt; 
+    </pre>
+    <iframe srcdoc="
+      <select>
+      <option value='1'>kayang</option>
+      <option value='2'>maen</option>
+      <option value='3'>tidur</option>
+      </select>      
+      "> </iframe>
+  </div>
+  
+  <div class="card">
+    <h2>Coba Sendiri</h2>
+    <p>Tulis kode HTML di bawah ini, lalu klik <i>Run</i> untuk melihat hasilnya:</p>
+    <textarea id="editor">&lt;h1&gt;Halo Sobat&lt;/h1&gt;
+&lt;p&gt;Belajar tag HTML itu mudah kan.&lt;/p&gt;</textarea>
+    <button onclick="runCode()">Run</button>
+    <iframe id="preview"></iframe>
+  </div>
+  
+  <div class="card">
+    <h2>daftar isi</h2>
+    <ul>
+      <li><a href="#awal">Awal - html</a></li>
+      <li><a href="#tag h1-h6">Tag h1-h6</a></li>
+      <li><a href="#tag p">Tag paragraf</a></li>
+      <li><a href="#tag link">Tag link</a></li>
+      <li><a href="#tag gambar">Tag gambar</a></li>
+      <li><a href="#tag text tebal">Tag text tebal</a></li>
+      <li><a href="#tag table">Tag tabel</a></li>
+      <li><a href="#tag list">Tag list</a></li>
+      <li><a href="#tag input">Tag input</a></li>
+      <li><a href="#tag select">Tag select</a></li>
+    </ul>
+  </div>
+  
+  <div class="card">
+    <h2>pembuat</h2>
+    <p>jika ingin berkomentar harap berbicara dgn sopan</p>
+    <a href="https://wa.me/6285811570814?text=*sangat²+membantu*">
+      <img src="https://i.imgur.com/1Awnj3A.png" alt="developer">
+    </a>
+  </div>
+</div>
+ 
+<footer>
+  &copy; 2025 zharApk - Dibuat untuk pembelajaran
+</footer>
+
+<script>
+  function runCode() {
+    const code = document.getElementById("editor").value;
+    const iframe = document.getElementById("preview");
+    iframe.srcdoc = `
+    <style>
+      body { background:#1e1e1e; color:white; font-family: Arial, sans-serif; }
+    </style>
+    ${code}
+  `;
+  }
+</script>
+
+</body>
+</html>
